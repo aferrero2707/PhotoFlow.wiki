@@ -2,8 +2,8 @@ Photoflow includes the G'MIC collection of image processing filters, and provide
 
 ***
 
-General-pourpose interface to G'MIC command interpreter
+### General-pourpose interface to G'MIC command interpreter
 
 ***
 
-Bilateral Smoothing filter
+### Bilateral Smoothing filter
