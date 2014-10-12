@@ -5,9 +5,7 @@ Photoflow includes the G'MIC collection of image processing filters, and provide
 ***
 
 ### Interface to G'MIC command interpreter
-
-
-
+![gmic tools](images/manual/gmic/gmic_command.png)
 ***
 
 ### Bilateral Smoothing filter
