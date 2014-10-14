@@ -1,0 +1,1 @@
+The curves tool allows to define a custom mapping between the input and ouput values of each pixel component.
