@@ -1,4 +1,4 @@
-[Overview of the graphical user interface]()
+[Overview of the graphical user interface](https://github.com/aferrero2707/PhotoFlow/wiki/User-interface-overview)
 
 Image editing tools:
 
