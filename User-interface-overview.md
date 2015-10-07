@@ -1,3 +1,5 @@
+[PhotoFlow Wiki](https://github.com/aferrero2707/PhotoFlow/wiki) > [User Manual](https://github.com/aferrero2707/PhotoFlow/wiki/Photoflow-User-Manual) > User Interface Overview
+
 The graphical user interface of photoflow is divided into three main panels:
 
 1. the left panel, where the tree-like layers structure of the current image is shown
