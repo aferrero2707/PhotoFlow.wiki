@@ -1,3 +1,5 @@
+[PhotoFlow Wiki](https://github.com/aferrero2707/PhotoFlow/wiki) > User Manual
+
 [Overview of the graphical user interface](https://github.com/aferrero2707/PhotoFlow/wiki/User-interface-overview)
 
 Image editing tools:
