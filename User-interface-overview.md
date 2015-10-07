@@ -14,7 +14,8 @@ The controls widgets that appear in the right panel have a common "header" follo
 The common header includes the basic layer parameters (name, blend mode, opacity and intensity), plus a number of small buttons:
 
 
-	Expand/collapse the controls.
+| ![expand](http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png) | Expand/collapse the controls.
+
 	Close the controls (it does no remove/delete the corresponding layer).
 	Toggle the layer  visibility. This button has the same effect as the corresponding check box in the layers list. Both can be used simultaneously.
 	Enable/disable the layer masks. When disabled, any grayscale layer mask associated to the layer is completely ignored. Useful to quickly preview the effect of a mask by toggling it on and off.
