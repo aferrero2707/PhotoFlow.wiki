@@ -16,7 +16,7 @@ The common header includes the basic layer parameters (name, blend mode, opacity
 
 |   |   |
 |---|---|
-| <img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png height="48" width="48"> | Expand/collapse the controls.|
+| <img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png > | Expand/collapse the controls.|
 | <img align=left src=http://1.bp.blogspot.com/-EbEhXiOv9D8/VddoS_j1CxI/AAAAAAAABSI/8_0veHPLeZs/s1600/close_doc.png height="48" width="48"> | Close the controls (it does no remove/delete the corresponding layer). |
 | <img align=left src=http://3.bp.blogspot.com/-8Nj4OKOPybY/VdOnxSOC-mI/AAAAAAAAAdk/pTAps_quF3w/s1600/visible_doc.png height="48" width="48"> | Toggle the layer  visibility. This button has the same effect as the corresponding check box in the layers list. Both can be used simultaneously. |
 | <img align=left src=http://4.bp.blogspot.com/-oGlcLNNU6A0/VdOnxU6p2TI/AAAAAAAAAdg/cncmxMuuaNc/s1600/mask_doc.png height="48" width="48"> | Enable/disable the layer masks. When disabled, any grayscale layer mask associated to the layer is completely ignored. Useful to quickly preview the effect of a mask by toggling it on and off. |
