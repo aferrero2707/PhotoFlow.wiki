@@ -23,7 +23,5 @@ The common header includes the basic layer parameters (name, blend mode, opacity
 | <img align=left src=http://4.bp.blogspot.com/-fvNp49gP1EM/VdOnxQz6lEI/AAAAAAAAAds/OAWt8sqw41M/s1600/pushpin_doc.png height="48" width="48"> | Toggle "sticky" flag on/off. When enabled, the preview area will always show the output of the corresponding layer, otherwise the composite output will be shown. Only one tool at a time will be set in "sticky" mode. |
 | <img align=left src="http://3.bp.blogspot.com/-OEBILvcpIq4/VdOn6wF3I0I/AAAAAAAAAd4/DSb_ghTgIOU/s1600/edit_doc.png" height="48" width="48"> | Toggle "editing" flag on/off. When enabled, mouse interactions in the preview area are allowed for the corresponding tool. Only one tool at a time will be set in "editing" mode. |
 
-The rest of the controls are basically equivalent to the ones available in the previous tools dialogs. 
-
 The "editing" flag probably deserves some additional clarifications. In PhotoFlow, several tools can be controlled via mouse interactions in the preview area. For example, control points can be added into a curves adjustment by control-clicking in the preview area, or the area selected by the crop tool can be adjusted by dragging the sides of a corresponding highlighted rectangle rendered on top of the preview image.
 However, only one tool at a time can eventually interact with the preview area, otherwise it would be a complete anarchy. The "editing flag" toggle button serves exactly this purpose: it defines which tool takes exclusive control of the mouse interactions in the preview area.
