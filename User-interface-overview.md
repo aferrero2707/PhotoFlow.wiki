@@ -21,7 +21,7 @@ The common header includes the basic layer parameters (name, blend mode, opacity
 | | Toggle the layer  visibility. This button has the same effect as the corresponding check box in the layers list. Both can be used simultaneously. |
 | | Enable/disable the layer masks. When disabled, any grayscale layer mask associated to the layer is completely ignored. Useful to quickly preview the effect of a mask by toggling it on and off. |
 | | Toggle "sticky" flag on/off. When enabled, the preview area will always show the output of the corresponding layer, otherwise the composite output will be shown. Only one tool at a time will be set in "sticky" mode. |
-| Toggle "editing" flag on/off. When enabled, mouse interactions in the preview area are allowed for the corresponding tool. Only one tool at a time will be set in "editing" mode. |
+| | Toggle "editing" flag on/off. When enabled, mouse interactions in the preview area are allowed for the corresponding tool. Only one tool at a time will be set in "editing" mode. |
 
 The rest of the controls are basically equivalent to the ones available in the previous tools dialogs. 
 
