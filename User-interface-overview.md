@@ -16,7 +16,7 @@ The common header includes the basic layer parameters (name, blend mode, opacity
 
 <img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png> Expand/collapse the controls.
 
-
+-----
 
 
 
