@@ -14,7 +14,7 @@ The controls widgets that appear in the right panel have a common "header" follo
 The common header includes the basic layer parameters (name, blend mode, opacity and intensity), plus a number of small buttons:
 
 
-<img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png> Expand/collapse the controls.
+<p> <img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png> Expand/collapse the controls.</p>
 
 <img align=left src=http://1.bp.blogspot.com/-EbEhXiOv9D8/VddoS_j1CxI/AAAAAAAABSI/8_0veHPLeZs/s1600/close_doc.png> Close the controls (it does no remove/delete the corresponding layer).
 
