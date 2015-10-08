@@ -17,11 +17,11 @@ The common header includes the basic layer parameters (name, blend mode, opacity
 |   |   |
 |---|---|
 | <img align=left src=http://2.bp.blogspot.com/-cGd3wBSA51s/VdOnqqpWpII/AAAAAAAAAdY/wYvfAGwNXs4/s1600/collapse_doc.png height="48" width="48"> | Expand/collapse the controls.|
-| <img align=left src=http://1.bp.blogspot.com/-EbEhXiOv9D8/VddoS_j1CxI/AAAAAAAABSI/8_0veHPLeZs/s1600/close_doc.png> | Close the controls (it does no remove/delete the corresponding layer). |
-| | Toggle the layer  visibility. This button has the same effect as the corresponding check box in the layers list. Both can be used simultaneously. |
-| | Enable/disable the layer masks. When disabled, any grayscale layer mask associated to the layer is completely ignored. Useful to quickly preview the effect of a mask by toggling it on and off. |
-| | Toggle "sticky" flag on/off. When enabled, the preview area will always show the output of the corresponding layer, otherwise the composite output will be shown. Only one tool at a time will be set in "sticky" mode. |
-| | Toggle "editing" flag on/off. When enabled, mouse interactions in the preview area are allowed for the corresponding tool. Only one tool at a time will be set in "editing" mode. |
+| <img align=left src=http://1.bp.blogspot.com/-EbEhXiOv9D8/VddoS_j1CxI/AAAAAAAABSI/8_0veHPLeZs/s1600/close_doc.png height="48" width="48"> | Close the controls (it does no remove/delete the corresponding layer). |
+| <img align=left src="http://3.bp.blogspot.com/-8Nj4OKOPybY/VdOnxSOC-mI/AAAAAAAAAdk/pTAps_quF3w/s1600/visible_doc.png" height="48" width="48"> | Toggle the layer  visibility. This button has the same effect as the corresponding check box in the layers list. Both can be used simultaneously. |
+| <img align=left src="http://4.bp.blogspot.com/-oGlcLNNU6A0/VdOnxU6p2TI/AAAAAAAAAdg/cncmxMuuaNc/s1600/mask_doc.png" height="48" width="48"> | Enable/disable the layer masks. When disabled, any grayscale layer mask associated to the layer is completely ignored. Useful to quickly preview the effect of a mask by toggling it on and off. |
+| img align=left src="http://4.bp.blogspot.com/-fvNp49gP1EM/VdOnxQz6lEI/AAAAAAAAAds/OAWt8sqw41M/s1600/pushpin_doc.png" height="48" width="48"> | Toggle "sticky" flag on/off. When enabled, the preview area will always show the output of the corresponding layer, otherwise the composite output will be shown. Only one tool at a time will be set in "sticky" mode. |
+| img align=left src="http://3.bp.blogspot.com/-OEBILvcpIq4/VdOn6wF3I0I/AAAAAAAAAd4/DSb_ghTgIOU/s1600/edit_doc.png" height="48" width="48"> | Toggle "editing" flag on/off. When enabled, mouse interactions in the preview area are allowed for the corresponding tool. Only one tool at a time will be set in "editing" mode. |
 
 The rest of the controls are basically equivalent to the ones available in the previous tools dialogs. 
 
