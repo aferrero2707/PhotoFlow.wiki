@@ -2,5 +2,5 @@
 
 The processing of RAW images is performed in two stages, associated to two independent tools:
 
-1. the **decoding** of the RAW data and its conversion into 32-bits floating point values is performed by the "RAW loader" tool
-2. the decoded RAW data is processed and converted into RGB format by the "RAW developer" tool
+1. the "RAW loader" tool performs the **decoding** of the RAW data and its conversion into 32-bits floating point values
+2. the "RAW developer" tool processes the floating-point RAW data, applying the *white balance*, *exposure compensation*, *demosaicing* and *color conversion* steps
