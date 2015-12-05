@@ -1,6 +1,6 @@
 Basic adjustments (brightness, contrast, saturation and hue)
 
-Curves
+[Curves](https://github.com/aferrero2707/PhotoFlow/wiki/Curves-tool)
 
 Channel inversion
 
