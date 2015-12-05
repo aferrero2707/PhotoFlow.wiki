@@ -6,5 +6,6 @@
 
 Image editing tools:
 
-* [Curves tool](https://github.com/aferrero2707/PhotoFlow/wiki/Curves-tool)
+* [Tone and color adjustment tools](https://github.com/aferrero2707/PhotoFlow/wiki/Tone-and-color-adjustment-tools)
+* Tools that generate pixel data
 * [G'MIC Filters](https://github.com/aferrero2707/PhotoFlow/wiki/GMIC-Filters-Group)
