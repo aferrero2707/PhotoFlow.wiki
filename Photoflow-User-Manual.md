@@ -6,6 +6,6 @@
 
 Image editing tools:
 
-* [Tone and color adjustment tools](https://github.com/aferrero2707/PhotoFlow/wiki/Tone-and-color-adjustment-tools)
+* [Basic tone and color adjustment tools](https://github.com/aferrero2707/PhotoFlow/wiki/Tone-and-color-adjustment-tools)
 * [Tools that generate pixel data](https://github.com/aferrero2707/PhotoFlow/wiki/Tools-that-generate-pixel-data)
 * [G'MIC Filters](https://github.com/aferrero2707/PhotoFlow/wiki/GMIC-Filters-Group)
