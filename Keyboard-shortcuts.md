@@ -1,7 +1,7 @@
 [PhotoFlow Wiki](https://github.com/aferrero2707/PhotoFlow/wiki) > [User Manual](https://github.com/aferrero2707/PhotoFlow/wiki/Photoflow-User-Manual) > Keyboard shortcuts
 
 PhotoFlow provides a number of keyboard shortcuts to speed-up common editing tasks.
-The list of currently implemented shortcuts is the collowing:
+The list of currently implemented shortcuts is the following:
 
 * *Ctrl+Shift+N*: add a new layer
 * *Ctrl+Shift+G*: add a new layer group
