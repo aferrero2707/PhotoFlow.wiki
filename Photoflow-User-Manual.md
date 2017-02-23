@@ -2,6 +2,8 @@
 
 [Overview of the graphical user interface](https://github.com/aferrero2707/PhotoFlow/wiki/User-interface-overview)
 
+[Keyboard shortcuts](https://github.com/aferrero2707/PhotoFlow/wiki/Keyboard-shortcuts)
+
 [RAW images development](https://github.com/aferrero2707/PhotoFlow/wiki/RAW-images-development)
 
 Image editing tools:
